@@ -1,0 +1,437 @@
+{
+  "source": "app.4a1547283b.js / qo + fixedRoll wild threshold",
+  "vectors": [
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 2007,
+      "remaining": 2007
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 1646,
+      "remaining": 1646
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 1646,
+      "remaining": 1646
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 401,
+      "remaining": 401
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 2007,
+      "remaining": 1997
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 1646,
+      "remaining": 1636
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 1646,
+      "remaining": 1636
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 401,
+      "remaining": 391
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 2007,
+      "remaining": 773
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 1646,
+      "remaining": 412
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 1646,
+      "remaining": 412
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-a",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 1629,
+      "remaining": 395
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 2844,
+      "remaining": 2844
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 1534,
+      "remaining": 1534
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 1534,
+      "remaining": 1534
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 1523,
+      "remaining": 1523
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 2844,
+      "remaining": 2834
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 1534,
+      "remaining": 1524
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 1534,
+      "remaining": 1524
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 1523,
+      "remaining": 1513
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 2844,
+      "remaining": 1610
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 1534,
+      "remaining": 300
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 1534,
+      "remaining": 300
+    },
+    {
+      "trainer": {
+        "id": "synthetic-wild-b",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 1523,
+      "remaining": 289
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 1476,
+      "remaining": 1476
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 348,
+      "remaining": 348
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 348,
+      "remaining": 348
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 0,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 348,
+      "remaining": 348
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 1476,
+      "remaining": 1466
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 348,
+      "remaining": 338
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 348,
+      "remaining": 338
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 10,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 348,
+      "remaining": 338
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": false,
+      "berry": false,
+      "rate": 0.00048828125,
+      "next": 1476,
+      "remaining": 242
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": false,
+      "berry": true,
+      "rate": 0.0009765625,
+      "next": 1476,
+      "remaining": 242
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": true,
+      "berry": false,
+      "rate": 0.0009765625,
+      "next": 1476,
+      "remaining": 242
+    },
+    {
+      "trainer": {
+        "id": "合成训练家",
+        "since": 1700000000000
+      },
+      "current": 1234,
+      "complete": true,
+      "berry": true,
+      "rate": 0.001953125,
+      "next": 1465,
+      "remaining": 231
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.zip
+.tools/
+.research/
+mega石头 (1).txt
+test-results/
+playwright-report/
+*.local

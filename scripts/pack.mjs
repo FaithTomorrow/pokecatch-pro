@@ -1,0 +1,13 @@
+import {zipSync,unzipSync} from 'fflate';
+import {readdirSync,readFileSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const pkg=JSON.parse(readFileSync('package.json','utf8'));
+const manifest=JSON.parse(readFileSync('dist/manifest.json','utf8'));
+assert.equal(manifest.version,pkg.version,'dist 版本过期，请先构建');
+const files={};function walk(dir,prefix=''){for(const item of readdirSync(dir,{withFileTypes:true})){const p=`${prefix}${item.name}`;if(item.isDirectory())walk(`${dir}/${item.name}`,`${p}/`);else files[p]=readFileSync(`${dir}/${item.name}`);}}walk('dist');
+const name=`pokecatch-pro-v${pkg.version}.zip`;const zip=zipSync(files,{level:9});writeFileSync(name,zip);writeFileSync(`${name}.sha256`,createHash('sha256').update(zip).digest('hex')+`  ${name}\n`);console.log(name,zip.length,'bytes');
+const extracted=unzipSync(readFileSync(name));
+assert.deepEqual(Object.keys(extracted).sort(),Object.keys(files).sort());
+for(const [path,bytes] of Object.entries(extracted))assert.deepEqual(Buffer.from(bytes),readFileSync(`dist/${path}`),path);
+console.log(`PASS: ${Object.keys(extracted).length} ZIP files match dist byte-for-byte`);

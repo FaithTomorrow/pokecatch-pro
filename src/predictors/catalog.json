@@ -1,0 +1,300 @@
+[
+  {
+    "key": "slowbronite",
+    "name": "呆壳兽进化石",
+    "channel": "chapter",
+    "counter": "slowbronite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "关都·12–13号道路 / 雨天",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "gyaradosite",
+    "name": "暴鲤龙进化石",
+    "channel": "chapter",
+    "counter": "gyaradosite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "城都·愤怒之湖 / 雷暴",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "absolite",
+    "name": "阿勃梭鲁进化石",
+    "channel": "chapter",
+    "counter": "absolite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "丰缘·120号道路 / 雷暴",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "abomasite",
+    "name": "暴雪王进化石",
+    "channel": "chapter",
+    "counter": "abomasite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "神奥·216/217号道路 / 暴风雪",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "pidgeotite",
+    "name": "大比鸟进化石",
+    "channel": "chapter",
+    "counter": "pidgeotite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "关都·1/2号道路 / 大风",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "manectite",
+    "name": "雷电兽进化石",
+    "channel": "chapter",
+    "counter": "manectite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "丰缘·110号道路 / 雷暴",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "altarianite",
+    "name": "七夕青鸟进化石",
+    "channel": "chapter",
+    "counter": "altarianite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "丰缘·114号道路 / 大风",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "glalitite",
+    "name": "冰鬼护进化石",
+    "channel": "chapter",
+    "counter": "glalitite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "丰缘·送神山山顶 / 雪天",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "sharpedonite",
+    "name": "巨牙鲨进化石",
+    "channel": "chapter",
+    "counter": "sharpedonite",
+    "rate": 0.05,
+    "fixedShiny": false,
+    "where": "丰缘·124号道路 / 雨天",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "lucarionite",
+    "name": "路卡利欧进化石",
+    "channel": "chapter",
+    "counter": "lucarionite",
+    "rate": 1,
+    "fixedShiny": true,
+    "where": "卡洛斯·精练之塔 / 可尔妮",
+    "condition": "通关卡洛斯、解锁 Mega；对应章节团战开放且获胜"
+  },
+  {
+    "key": "venusaurite",
+    "name": "妙蛙花进化石",
+    "channel": "wild",
+    "counter": "venusaurite",
+    "rate": 0.01,
+    "where": "关都·常青森林",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "charizardite-x",
+    "name": "喷火龙进化石 X",
+    "channel": "wild",
+    "counter": "charizardite",
+    "rate": 0.01,
+    "where": "关都·3/9号道路 / 夜晚",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "charizardite-y",
+    "name": "喷火龙进化石 Y",
+    "channel": "wild",
+    "counter": "charizardite",
+    "rate": 0.01,
+    "where": "关都·3/9号道路 / 夜晚",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "blastoisinite",
+    "name": "水箭龟进化石",
+    "channel": "wild",
+    "counter": "blastoisinite",
+    "rate": 0.01,
+    "where": "关都·1号道路/金珠桥 / 雨天",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "beedrillite",
+    "name": "大针蜂进化石",
+    "channel": "wild",
+    "counter": "beedrillite",
+    "rate": 0.01,
+    "where": "关都·常青森林 / 白天",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "pinsirite",
+    "name": "凯罗斯进化石",
+    "channel": "wild",
+    "counter": "pinsirite",
+    "rate": 0.05,
+    "where": "城都·自然公园/狩猎地带 / 白天",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "scizorite",
+    "name": "巨钳螳螂进化石",
+    "channel": "wild",
+    "counter": "scizorite",
+    "rate": 0.05,
+    "where": "城都·自然公园 / 白天",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "heracronite",
+    "name": "赫拉克罗斯进化石",
+    "channel": "wild",
+    "counter": "heracronite",
+    "rate": 0.05,
+    "where": "城都·33/42号道路 / 白天",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "houndoominite",
+    "name": "黑鲁加进化石",
+    "channel": "wild",
+    "counter": "houndoominite",
+    "rate": 0.025,
+    "where": "满足家族遭遇地点 / 夜晚",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "tyranitarite",
+    "name": "班基拉斯进化石",
+    "channel": "wild",
+    "counter": "tyranitarite",
+    "rate": 0.05,
+    "where": "满足家族遭遇地点",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "sceptilite",
+    "name": "蜥蜴王进化石",
+    "channel": "wild",
+    "counter": "sceptilite",
+    "rate": 0.01,
+    "where": "丰缘·101/119号道路",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "blazikenite",
+    "name": "火焰鸡进化石",
+    "channel": "wild",
+    "counter": "blazikenite",
+    "rate": 0.01,
+    "where": "丰缘·102–103号道路 / 夜晚",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "swampertite",
+    "name": "巨沼怪进化石",
+    "channel": "wild",
+    "counter": "swampertite",
+    "rate": 0.01,
+    "where": "丰缘·104号道路 / 雨天",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "mawilite",
+    "name": "大嘴娃进化石",
+    "channel": "wild",
+    "counter": "mawilite",
+    "rate": 0.05,
+    "where": "满足家族遭遇地点",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "aggronite",
+    "name": "波士可多拉进化石",
+    "channel": "wild",
+    "counter": "aggronite",
+    "rate": 0.01,
+    "where": "丰缘·石之洞窟",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "lopunnite",
+    "name": "长耳兔进化石",
+    "channel": "wild",
+    "counter": "lopunnite",
+    "rate": 0.01,
+    "where": "神奥·随意广场/花苑花田",
+    "condition": "通关卡洛斯、解锁 Mega；击败该家族宝可梦，并满足地点/时间/天气"
+  },
+  {
+    "key": "gengarite",
+    "name": "耿鬼进化石",
+    "channel": "spot",
+    "counter": "gengarite",
+    "rate": 0.01,
+    "where": "关都·宝可梦塔",
+    "condition": "通关卡洛斯、解锁 Mega；队伍需要 耿鬼；距上次判定至少 15 场；无待领取 Spot"
+  },
+  {
+    "key": "ampharosite",
+    "name": "电龙进化石",
+    "channel": "spot",
+    "counter": "ampharosite",
+    "rate": 0.01,
+    "where": "城都·浅葱灯塔",
+    "condition": "通关卡洛斯、解锁 Mega；队伍需要 电龙；距上次判定至少 15 场；无待领取 Spot"
+  },
+  {
+    "key": "medichamite",
+    "name": "恰雷姆进化石",
+    "channel": "spot",
+    "counter": "medichamite",
+    "rate": 0.01,
+    "where": "丰缘·送神山山顶·雾天",
+    "condition": "通关卡洛斯、解锁 Mega；队伍需要 恰雷姆；距上次判定至少 15 场；无待领取 Spot"
+  },
+  {
+    "key": "cameruptite",
+    "name": "喷火驼进化石",
+    "channel": "spot",
+    "counter": "cameruptite",
+    "rate": 0.01,
+    "where": "丰缘·112号道路·晴天",
+    "condition": "通关卡洛斯、解锁 Mega；队伍需要 喷火驼；距上次判定至少 15 场；无待领取 Spot"
+  },
+  {
+    "key": "banettite",
+    "name": "诅咒娃娃进化石",
+    "channel": "spot",
+    "counter": "banettite",
+    "rate": 0.01,
+    "where": "丰缘·送神山山顶·夜晚",
+    "condition": "通关卡洛斯、解锁 Mega；队伍需要 诅咒娃娃；距上次判定至少 15 场；无待领取 Spot"
+  },
+  {
+    "key": "galladite",
+    "name": "艾路雷朵进化石",
+    "channel": "spot",
+    "counter": "galladite",
+    "rate": 0.01,
+    "where": "神奥·209号道路",
+    "condition": "通关卡洛斯、解锁 Mega；队伍需要 艾路雷朵和沙奈朵；距上次判定至少 15 场；无待领取 Spot"
+  }
+]

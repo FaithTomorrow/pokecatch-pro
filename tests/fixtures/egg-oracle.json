@@ -1,0 +1,1010 @@
+{
+  "source": "app.04653a29e3.js",
+  "sha256": "04653a29e33f4e6fb9aa5926bcda7079a0d74e29f3f2ff09bb29c9be544d7b89",
+  "vectors": [
+    {
+      "egg": {
+        "uid": "synthetic-0",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-1",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "k": 1
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-2",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "k": 2,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-3",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "k": 3,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-4",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "bx": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-5",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "bx": false,
+        "k": 5
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-6",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "bx": false,
+        "k": 6,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-7",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "bx": false,
+        "k": 7,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-8",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "bx": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.00390625,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-9",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "bx": true,
+        "k": 9
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.00390625,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-10",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "bx": true,
+        "k": 10,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.00390625,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-11",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "bx": true,
+        "k": 11,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.00390625,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-12",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-13",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "k": 13
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-14",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "k": 14,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-15",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "k": 15,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-16",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "bx": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-17",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "bx": false,
+        "k": 17
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-18",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "bx": false,
+        "k": 18,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-19",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "bx": false,
+        "k": 19,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.001953125,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-20",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "bx": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.00390625,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-21",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "bx": true,
+        "k": 21
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.00390625,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-22",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "bx": true,
+        "k": 22,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.00390625,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-23",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 0,
+        "bx": true,
+        "k": 23,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.00390625,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-24",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.1,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-25",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "k": 25
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.1,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-26",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "k": 26,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.1,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-27",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "k": 27,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.1,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-28",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "bx": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.1,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-29",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "bx": false,
+        "k": 29
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.1,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-30",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "bx": false,
+        "k": 30,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.1,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-31",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "bx": false,
+        "k": 31,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.1,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-32",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "bx": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.2,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-33",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "bx": true,
+        "k": 33
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.2,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-34",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "bx": true,
+        "k": 34,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.2,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-35",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 1,
+        "bx": true,
+        "k": 35,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.2,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-36",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.0625,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-37",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "k": 37
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.0625,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-38",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "k": 38,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.0625,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-39",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "k": 39,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.0625,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-40",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "bx": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.0625,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-41",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "bx": false,
+        "k": 41
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.0625,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-42",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "bx": false,
+        "k": 42,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.0625,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-43",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "bx": false,
+        "k": 43,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.0625,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-44",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "bx": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.125,
+        "blocked": false,
+        "local": false,
+        "actual": false
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-45",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "bx": true,
+        "k": 45
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.125,
+        "blocked": true,
+        "local": false,
+        "actual": null
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-46",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "bx": true,
+        "k": 46,
+        "shiny": true
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.125,
+        "blocked": false,
+        "local": true,
+        "actual": true
+      }
+    },
+    {
+      "egg": {
+        "uid": "synthetic-47",
+        "id": 1,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700000000001,
+        "sp": 2,
+        "bx": true,
+        "k": 47,
+        "so": 1,
+        "shiny": false
+      },
+      "trainer": {
+        "id": "synthetic-eggs-020",
+        "since": 1700000000000
+      },
+      "expected": {
+        "rate": 0.125,
+        "blocked": false,
+        "local": false,
+        "actual": true
+      }
+    }
+  ]
+}

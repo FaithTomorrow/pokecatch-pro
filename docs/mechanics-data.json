@@ -1,0 +1,235 @@
+{
+  "source": "https://pokecatch-online.app/bundle/app.04653a29e3.js",
+  "date": "2026-12-09",
+  "wild": [
+    {
+      "gem": "venusaurite",
+      "fam": [
+        1,
+        2,
+        3
+      ],
+      "rate": 0.01,
+      "at": [
+        "kanto:Forêt de Jade"
+      ]
+    },
+    {
+      "gem": [
+        "charizardite-x",
+        "charizardite-y"
+      ],
+      "tag": "charizardite",
+      "fam": [
+        4,
+        5,
+        6
+      ],
+      "rate": 0.01,
+      "when": "night",
+      "at": [
+        "kanto:Route 3",
+        "kanto:Route 9"
+      ]
+    },
+    {
+      "gem": "blastoisinite",
+      "fam": [
+        7,
+        8,
+        9
+      ],
+      "rate": 0.01,
+      "when": "rain",
+      "at": [
+        "kanto:Route 1",
+        "kanto:Pont Pépite"
+      ]
+    },
+    {
+      "gem": "beedrillite",
+      "fam": [
+        13,
+        14,
+        15
+      ],
+      "rate": 0.01,
+      "when": "day",
+      "at": [
+        "kanto:Forêt de Jade"
+      ]
+    },
+    {
+      "gem": "pinsirite",
+      "fam": [
+        127
+      ],
+      "rate": 0.03,
+      "when": "day",
+      "at": [
+        "johto:Parc Naturel",
+        "Parc Safari"
+      ]
+    },
+    {
+      "gem": "scizorite",
+      "fam": [
+        123,
+        212
+      ],
+      "rate": 0.03,
+      "when": "day",
+      "at": [
+        "johto:Parc Naturel"
+      ]
+    },
+    {
+      "gem": "heracronite",
+      "fam": [
+        214
+      ],
+      "rate": 0.03,
+      "when": "day",
+      "at": [
+        "johto:Route 33",
+        "johto:Route 42"
+      ]
+    },
+    {
+      "gem": "houndoominite",
+      "fam": [
+        228,
+        229
+      ],
+      "rate": 0.015,
+      "when": "night"
+    },
+    {
+      "gem": "tyranitarite",
+      "fam": [
+        246,
+        247,
+        248
+      ],
+      "rate": 0.03
+    },
+    {
+      "gem": "sceptilite",
+      "fam": [
+        252,
+        253,
+        254
+      ],
+      "rate": 0.01,
+      "at": [
+        "hoenn:Route 101",
+        "hoenn:Route 119"
+      ]
+    },
+    {
+      "gem": "blazikenite",
+      "fam": [
+        255,
+        256,
+        257
+      ],
+      "rate": 0.01,
+      "when": "night",
+      "at": [
+        "hoenn:Routes 102-103"
+      ]
+    },
+    {
+      "gem": "swampertite",
+      "fam": [
+        258,
+        259,
+        260
+      ],
+      "rate": 0.01,
+      "when": "rain",
+      "at": [
+        "hoenn:Route 104"
+      ]
+    },
+    {
+      "gem": "mawilite",
+      "fam": [
+        303
+      ],
+      "rate": 0.03
+    },
+    {
+      "gem": "aggronite",
+      "fam": [
+        304,
+        305,
+        306
+      ],
+      "rate": 0.01,
+      "at": [
+        "hoenn:Grotte Granite"
+      ]
+    },
+    {
+      "gem": "lopunnite",
+      "fam": [
+        427,
+        428
+      ],
+      "rate": 0.01,
+      "at": [
+        "sinnoh:Square Paisible",
+        "sinnoh:Pré de Floraville"
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "gem": "gengarite",
+      "at": "kanto:Tour Pokémon",
+      "team": [
+        94
+      ]
+    },
+    {
+      "gem": "ampharosite",
+      "at": "johto:Phare d'Oliville",
+      "team": [
+        181
+      ]
+    },
+    {
+      "gem": "medichamite",
+      "at": "hoenn:Sommet du Mont Mémoria",
+      "when": "fog",
+      "team": [
+        308
+      ]
+    },
+    {
+      "gem": "cameruptite",
+      "at": "hoenn:Route 112",
+      "when": "sun",
+      "team": [
+        323
+      ]
+    },
+    {
+      "gem": "banettite",
+      "at": "hoenn:Sommet du Mont Mémoria",
+      "when": "night",
+      "team": [
+        354
+      ]
+    },
+    {
+      "gem": "galladite",
+      "at": "sinnoh:Route 209",
+      "team": [
+        475,
+        282
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "generated": "2026-12-09",
+  "synthetic": true,
+  "originalInputSha256": "0425a4d412bbd702dfb57aebedee114b88d603b0415b8adc177d1b0468f6cc6f",
+  "currentSource": {
+    "date": "2026-12-09",
+    "build": "cf7808a773",
+    "asset": "app.04653a29e3.js",
+    "sha256": "04653a29e33f4e6fb9aa5926bcda7079a0d74e29f3f2ff09bb29c9be544d7b89"
+  },
+  "v020": {
+    "source": "https://pokecatch-online.app/bundle/app.04653a29e3.js",
+    "sourceSha256": "04653a29e33f4e6fb9aa5926bcda7079a0d74e29f3f2ff09bb29c9be544d7b89",
+    "eggOracleCount": 48,
+    "fixtureFiles": [
+      "account-020.json",
+      "account-020-compact.json",
+      "account-020-decoded.json",
+      "egg-oracle.json"
+    ],
+    "personalData": false
+  }
+}

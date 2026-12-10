@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-09",
+  "kind": "Factual ID / name / type lookup; excludes descriptions and artwork",
+  "count": 879,
+  "sources": [
+    "https://pokecatch-online.app/bundle/app.04653a29e3.js",
+    "https://pokecatch-online.app/bundle/lang-zh-Hans.8b3062d6c4.js"
+  ],
+  "forms": "Explicit form types if present; otherwise inherits base. Missing localized form names labeled by ID or Mega tag.",
+  "sha256": "e817b4854abd4bf4dc1c529d2d86870dc567c7f299e1698903fa27cf810b205c"
+}
