@@ -3,11 +3,16 @@
 An unofficial, local-only, read-only Chrome MV3 side panel built with React, TypeScript and Vite.
 Not affiliated with Pokémon, Nintendo, Game Freak or PokéCatch. No paid API or external backend required.
 
-## Installation
+## Installation — no build required
 
-Unzip `pokecatch-pro-v0.4.0.zip`. Open `chrome://extensions`, enable Developer mode, choose **Load unpacked**, and select the folder containing manifest.json (or the generated `dist`). Chrome 116+ is required.
-Open https://pokecatch-online.app/, load your game, allow it to save, then reload the game page after installing the extension. Click the extension toolbar action and Refresh in the side panel.
-Chrome cannot load the ZIP directly. This is a local development package, not a signed Store package.
+1. [Download the repository ZIP](https://github.com/FaithTomorrow/pokecatch-pro/archive/refs/heads/main.zip) and extract it.
+2. Open chrome://extensions, enable Developer mode and click **Load unpacked**.
+3. **Select pokecatch-pro-main/dist, not the repository root.** It contains manifest.json, background.js, content.js, sidepanel.html and assets.
+4. Open https://pokecatch-online.app/ in Chrome 116+, load your save and refresh the game page. Open the extension and click Refresh.
+
+Earlier source ZIPs did not include dist: download again. The root manifest is a build input and cannot run without the compiled entrypoints. Do not load the ZIP directly or double-click the HTML file.
+
+Actions artifacts remain an alternative (GitHub sign-in required); extract both the artifact wrapper and the inner extension ZIP. No Store listing or GitHub Release is published.
 
 ## Implemented
 

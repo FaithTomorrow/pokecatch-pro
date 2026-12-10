@@ -1,0 +1,1 @@
+"use strict";(()=>{chrome.sidePanel.setPanelBehavior({openPanelOnActionClick:!0}).catch(()=>console.warn("\u65E0\u6CD5\u542F\u7528\u4FA7\u8FB9\u680F\uFF0C\u8BF7\u901A\u8FC7 Chrome \u4FA7\u8FB9\u680F\u83DC\u5355\u6253\u5F00\u3002"));})();

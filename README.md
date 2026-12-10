@@ -5,19 +5,19 @@
 本项目与 Pokémon、Nintendo、Game Freak 和 PokéCatch 官方无隶属关系，未获官方背书。
 所有账号计算在本机完成，不需要付费 API 或服务器。
 
-## 安装
+## 安装（无需编译）
 
-1. 下载或使用本地 `pokecatch-pro-v0.4.0.zip`，解压到固定文件夹。Chrome 开发者模式不能直接加载 ZIP。
-2. 打开 `chrome://extensions`，启用「开发者模式」，点击「加载已解压的扩展程序」。
-3. 选择包含 manifest.json 的解压目录；源码用户直接选择 `dist`。
-4. 在 Chrome 116+ 打开 https://pokecatch-online.app/，进入游戏，等待游戏正常保存。
-5. 刷新游戏页面（使新安装的内容脚本生效），点击扩展工具栏图标打开侧边栏，点击「刷新」。
-6. 在「Mega 石预测」中查看结果。可在设置启用每 15 秒自动刷新，默认关闭。
+1. [点击下载完整仓库 ZIP](https://github.com/FaithTomorrow/pokecatch-pro/archive/refs/heads/main.zip)，解压到固定文件夹。也可以在仓库主页选择 **Code → Download ZIP**。
+2. 打开 Chrome 的 `chrome://extensions`，启用右上角「开发者模式」，点击「加载已解压的扩展程序」。
+3. **选择解压目录里的 `pokecatch-pro-main/dist` 文件夹，不要选仓库根目录。** dist 内应同时包含 manifest.json、background.js、content.js、sidepanel.html 和 assets 文件夹。
+4. 在 Chrome 116+ 打开 https://pokecatch-online.app/，进入游戏并等待保存，然后刷新游戏页面。
+5. 点击扩展工具栏图标打开侧边栏，点击右上角刷新。默认仅从当前活动游戏标签页读取数据。
 
-无需粘贴存档或执行控制台脚本。读取仅来自当前窗口的活动游戏标签页，不会选择其他账号标签页。
-ZIP 不是 Chrome 商店签名包。源码公开于 [GitHub](https://github.com/FaithTomorrow/pokecatch-pro)。
+**以前下载的仓库 ZIP 没有 dist，请重新下载。** 根目录的 manifest.json 是构建配置，直接加载根目录会因缺少编译后的脚本而失败。不要双击 sidepanel.html，也不能把 ZIP 直接加载到 Chrome。
 
-安装包可在 [Actions](https://github.com/FaithTomorrow/pokecatch-pro/actions) 的成功构建页面底部下载 pokecatch-pro-v0.4.0 artifact（GitHub 要求登录下载）；解压外层 artifact 后，再解压内层扩展 ZIP。也可按下文从源码构建。尚未发布 GitHub Release 或上架 Chrome 商店。
+另一种下载方式是 [Actions 构建产物](https://github.com/FaithTomorrow/pokecatch-pro/actions)（需要 GitHub 登录）：下载成功运行中的 pokecatch-pro-v0.4.0 artifact，解压外层 artifact，再解压里面的扩展 ZIP，加载内层含 manifest.json 的目录。
+
+无需粘贴存档或运行控制台脚本；不修改游戏数据。当前没有 Chrome 商店或 GitHub Release 发行页。
 
 ## 从旧版本升级
 

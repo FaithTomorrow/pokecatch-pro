@@ -13,6 +13,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      - run: node scripts/check-dist-sync.mjs
       - run: npx playwright install --with-deps chromium
       - run: node scripts/smoke.mjs
       - run: npm run pack
