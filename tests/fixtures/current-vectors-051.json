@@ -1,0 +1,729 @@
+[
+  {
+    "save": {
+      "trainer": {
+        "id": "synthetic-0",
+        "since": 1700000000000
+      },
+      "mega": {
+        "r": {
+          "slowbronite": 0
+        },
+        "n": {
+          "charizardite": 0
+        },
+        "q": {
+          "gengarite": 0
+        },
+        "g": {},
+        "s": {}
+      }
+    },
+    "events": [
+      {
+        "key": "venusaurite",
+        "shiny": false,
+        "next": 36
+      },
+      {
+        "key": "venusaurite",
+        "shiny": true,
+        "next": 47
+      },
+      {
+        "key": "charizardite-y",
+        "shiny": false,
+        "next": 14
+      },
+      {
+        "key": "charizardite-y",
+        "shiny": true,
+        "next": 97
+      },
+      {
+        "key": "charizardite-x",
+        "shiny": false,
+        "next": 102
+      },
+      {
+        "key": "charizardite-x",
+        "shiny": true,
+        "next": 117
+      },
+      {
+        "key": "blastoisinite",
+        "shiny": false,
+        "next": 41
+      },
+      {
+        "key": "blastoisinite",
+        "shiny": true,
+        "next": 49
+      },
+      {
+        "key": "beedrillite",
+        "shiny": false,
+        "next": 247
+      },
+      {
+        "key": "beedrillite",
+        "shiny": true,
+        "next": 252
+      },
+      {
+        "key": "pinsirite",
+        "shiny": false,
+        "next": 30
+      },
+      {
+        "key": "pinsirite",
+        "shiny": true,
+        "next": 58
+      },
+      {
+        "key": "scizorite",
+        "shiny": false,
+        "next": 18
+      },
+      {
+        "key": "scizorite",
+        "shiny": true,
+        "next": 148
+      },
+      {
+        "key": "heracronite",
+        "shiny": false,
+        "next": 6
+      },
+      {
+        "key": "heracronite",
+        "shiny": true,
+        "next": 39
+      },
+      {
+        "key": "houndoominite",
+        "shiny": false,
+        "next": 157
+      },
+      {
+        "key": "houndoominite",
+        "shiny": true,
+        "next": 445
+      },
+      {
+        "key": "tyranitarite",
+        "shiny": true,
+        "next": 4
+      },
+      {
+        "key": "tyranitarite",
+        "shiny": false,
+        "next": 8
+      },
+      {
+        "key": "sceptilite",
+        "shiny": false,
+        "next": 92
+      },
+      {
+        "key": "sceptilite",
+        "shiny": true,
+        "next": 98
+      },
+      {
+        "key": "blazikenite",
+        "shiny": false,
+        "next": 71
+      },
+      {
+        "key": "blazikenite",
+        "shiny": true,
+        "next": 177
+      },
+      {
+        "key": "swampertite",
+        "shiny": true,
+        "next": 71
+      },
+      {
+        "key": "swampertite",
+        "shiny": false,
+        "next": 94
+      },
+      {
+        "key": "mawilite",
+        "shiny": false,
+        "next": 19
+      },
+      {
+        "key": "mawilite",
+        "shiny": true,
+        "next": 29
+      },
+      {
+        "key": "aggronite",
+        "shiny": false,
+        "next": 2
+      },
+      {
+        "key": "aggronite",
+        "shiny": true,
+        "next": 249
+      },
+      {
+        "key": "lopunnite",
+        "shiny": false,
+        "next": 118
+      },
+      {
+        "key": "lopunnite",
+        "shiny": true,
+        "next": 127
+      },
+      {
+        "key": "gengarite",
+        "shiny": true,
+        "next": 59
+      },
+      {
+        "key": "gengarite",
+        "shiny": false,
+        "next": 111
+      },
+      {
+        "key": "ampharosite",
+        "shiny": true,
+        "next": 41
+      },
+      {
+        "key": "ampharosite",
+        "shiny": false,
+        "next": 150
+      },
+      {
+        "key": "medichamite",
+        "shiny": false,
+        "next": 98
+      },
+      {
+        "key": "medichamite",
+        "shiny": true,
+        "next": 163
+      },
+      {
+        "key": "cameruptite",
+        "shiny": false,
+        "next": 114
+      },
+      {
+        "key": "cameruptite",
+        "shiny": true,
+        "next": 123
+      },
+      {
+        "key": "banettite",
+        "shiny": false,
+        "next": 54
+      },
+      {
+        "key": "banettite",
+        "shiny": true,
+        "next": 176
+      },
+      {
+        "key": "galladite",
+        "shiny": false,
+        "next": 17
+      },
+      {
+        "key": "galladite",
+        "shiny": true,
+        "next": 38
+      }
+    ]
+  },
+  {
+    "save": {
+      "trainer": {
+        "id": "synthetic-1",
+        "since": 1700000000001
+      },
+      "mega": {
+        "r": {
+          "slowbronite": 17
+        },
+        "n": {
+          "charizardite": 31
+        },
+        "q": {
+          "gengarite": 13
+        },
+        "g": {
+          "charizardite-x": [
+            0,
+            1
+          ],
+          "gengarite": [
+            1,
+            0
+          ]
+        },
+        "s": {}
+      }
+    },
+    "events": [
+      {
+        "key": "venusaurite",
+        "shiny": false,
+        "next": 44
+      },
+      {
+        "key": "venusaurite",
+        "shiny": true,
+        "next": 229
+      },
+      {
+        "key": "charizardite-x",
+        "shiny": true,
+        "next": 45
+      },
+      {
+        "key": "charizardite-y",
+        "shiny": false,
+        "next": 86
+      },
+      {
+        "key": "charizardite-y",
+        "shiny": true,
+        "next": 103
+      },
+      {
+        "key": "blastoisinite",
+        "shiny": false,
+        "next": 13
+      },
+      {
+        "key": "blastoisinite",
+        "shiny": true,
+        "next": 79
+      },
+      {
+        "key": "beedrillite",
+        "shiny": false,
+        "next": 72
+      },
+      {
+        "key": "beedrillite",
+        "shiny": true,
+        "next": 104
+      },
+      {
+        "key": "pinsirite",
+        "shiny": false,
+        "next": 9
+      },
+      {
+        "key": "pinsirite",
+        "shiny": true,
+        "next": 74
+      },
+      {
+        "key": "scizorite",
+        "shiny": false,
+        "next": 17
+      },
+      {
+        "key": "scizorite",
+        "shiny": true,
+        "next": 65
+      },
+      {
+        "key": "heracronite",
+        "shiny": false,
+        "next": 5
+      },
+      {
+        "key": "heracronite",
+        "shiny": true,
+        "next": 20
+      },
+      {
+        "key": "houndoominite",
+        "shiny": false,
+        "next": 41
+      },
+      {
+        "key": "houndoominite",
+        "shiny": true,
+        "next": 129
+      },
+      {
+        "key": "tyranitarite",
+        "shiny": false,
+        "next": 6
+      },
+      {
+        "key": "tyranitarite",
+        "shiny": true,
+        "next": 16
+      },
+      {
+        "key": "sceptilite",
+        "shiny": false,
+        "next": 18
+      },
+      {
+        "key": "sceptilite",
+        "shiny": true,
+        "next": 26
+      },
+      {
+        "key": "blazikenite",
+        "shiny": false,
+        "next": 269
+      },
+      {
+        "key": "blazikenite",
+        "shiny": true,
+        "next": 467
+      },
+      {
+        "key": "swampertite",
+        "shiny": false,
+        "next": 104
+      },
+      {
+        "key": "swampertite",
+        "shiny": true,
+        "next": 164
+      },
+      {
+        "key": "mawilite",
+        "shiny": false,
+        "next": 28
+      },
+      {
+        "key": "mawilite",
+        "shiny": true,
+        "next": 31
+      },
+      {
+        "key": "aggronite",
+        "shiny": false,
+        "next": 19
+      },
+      {
+        "key": "aggronite",
+        "shiny": true,
+        "next": 110
+      },
+      {
+        "key": "lopunnite",
+        "shiny": false,
+        "next": 118
+      },
+      {
+        "key": "lopunnite",
+        "shiny": true,
+        "next": 168
+      },
+      {
+        "key": "gengarite",
+        "shiny": true,
+        "next": 49
+      },
+      {
+        "key": "ampharosite",
+        "shiny": false,
+        "next": 149
+      },
+      {
+        "key": "ampharosite",
+        "shiny": true,
+        "next": 701
+      },
+      {
+        "key": "medichamite",
+        "shiny": false,
+        "next": 297
+      },
+      {
+        "key": "medichamite",
+        "shiny": true,
+        "next": 363
+      },
+      {
+        "key": "cameruptite",
+        "shiny": false,
+        "next": 112
+      },
+      {
+        "key": "cameruptite",
+        "shiny": true,
+        "next": 120
+      },
+      {
+        "key": "banettite",
+        "shiny": false,
+        "next": 35
+      },
+      {
+        "key": "banettite",
+        "shiny": true,
+        "next": 196
+      },
+      {
+        "key": "galladite",
+        "shiny": false,
+        "next": 251
+      },
+      {
+        "key": "galladite",
+        "shiny": true,
+        "next": 315
+      }
+    ]
+  },
+  {
+    "save": {
+      "trainer": {
+        "id": "synthetic-2",
+        "since": 1700000000002
+      },
+      "mega": {
+        "r": {
+          "slowbronite": 34
+        },
+        "n": {
+          "charizardite": 62
+        },
+        "q": {
+          "gengarite": 26
+        },
+        "g": {},
+        "s": {
+          "charizardite-y": [
+            1,
+            0
+          ],
+          "gengarite": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "events": [
+      {
+        "key": "venusaurite",
+        "shiny": false,
+        "next": 384
+      },
+      {
+        "key": "venusaurite",
+        "shiny": true,
+        "next": 523
+      },
+      {
+        "key": "charizardite-x",
+        "shiny": false,
+        "next": 528
+      },
+      {
+        "key": "charizardite-x",
+        "shiny": true,
+        "next": 816
+      },
+      {
+        "key": "charizardite-y",
+        "shiny": false,
+        "next": 944
+      },
+      {
+        "key": "blastoisinite",
+        "shiny": false,
+        "next": 44
+      },
+      {
+        "key": "blastoisinite",
+        "shiny": true,
+        "next": 53
+      },
+      {
+        "key": "beedrillite",
+        "shiny": false,
+        "next": 88
+      },
+      {
+        "key": "beedrillite",
+        "shiny": true,
+        "next": 156
+      },
+      {
+        "key": "pinsirite",
+        "shiny": false,
+        "next": 35
+      },
+      {
+        "key": "pinsirite",
+        "shiny": true,
+        "next": 117
+      },
+      {
+        "key": "scizorite",
+        "shiny": false,
+        "next": 17
+      },
+      {
+        "key": "scizorite",
+        "shiny": true,
+        "next": 22
+      },
+      {
+        "key": "heracronite",
+        "shiny": false,
+        "next": 6
+      },
+      {
+        "key": "heracronite",
+        "shiny": true,
+        "next": 45
+      },
+      {
+        "key": "houndoominite",
+        "shiny": false,
+        "next": 74
+      },
+      {
+        "key": "houndoominite",
+        "shiny": true,
+        "next": 153
+      },
+      {
+        "key": "tyranitarite",
+        "shiny": false,
+        "next": 74
+      },
+      {
+        "key": "tyranitarite",
+        "shiny": true,
+        "next": 94
+      },
+      {
+        "key": "sceptilite",
+        "shiny": false,
+        "next": 1
+      },
+      {
+        "key": "sceptilite",
+        "shiny": true,
+        "next": 125
+      },
+      {
+        "key": "blazikenite",
+        "shiny": false,
+        "next": 172
+      },
+      {
+        "key": "blazikenite",
+        "shiny": true,
+        "next": 243
+      },
+      {
+        "key": "swampertite",
+        "shiny": false,
+        "next": 30
+      },
+      {
+        "key": "swampertite",
+        "shiny": true,
+        "next": 224
+      },
+      {
+        "key": "mawilite",
+        "shiny": false,
+        "next": 60
+      },
+      {
+        "key": "mawilite",
+        "shiny": true,
+        "next": 83
+      },
+      {
+        "key": "aggronite",
+        "shiny": false,
+        "next": 61
+      },
+      {
+        "key": "aggronite",
+        "shiny": true,
+        "next": 98
+      },
+      {
+        "key": "lopunnite",
+        "shiny": false,
+        "next": 30
+      },
+      {
+        "key": "lopunnite",
+        "shiny": true,
+        "next": 51
+      },
+      {
+        "key": "gengarite",
+        "shiny": false,
+        "next": 149
+      },
+      {
+        "key": "ampharosite",
+        "shiny": false,
+        "next": 129
+      },
+      {
+        "key": "ampharosite",
+        "shiny": true,
+        "next": 205
+      },
+      {
+        "key": "medichamite",
+        "shiny": false,
+        "next": 80
+      },
+      {
+        "key": "medichamite",
+        "shiny": true,
+        "next": 84
+      },
+      {
+        "key": "cameruptite",
+        "shiny": false,
+        "next": 26
+      },
+      {
+        "key": "cameruptite",
+        "shiny": true,
+        "next": 38
+      },
+      {
+        "key": "banettite",
+        "shiny": false,
+        "next": 10
+      },
+      {
+        "key": "banettite",
+        "shiny": true,
+        "next": 13
+      },
+      {
+        "key": "galladite",
+        "shiny": false,
+        "next": 67
+      },
+      {
+        "key": "galladite",
+        "shiny": true,
+        "next": 118
+      }
+    ]
+  }
+]

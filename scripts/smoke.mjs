@@ -12,7 +12,7 @@ try{
  const worker=context.serviceWorkers()[0]||await context.waitForEvent('serviceworker');
  const id=new URL(worker.url()).host;
  const game=await context.newPage();
- await context.route('https://pokecatch-online.app/**',route=>route.fulfill({contentType:route.request().url().endsWith('.js')?'application/javascript':'text/html',body:route.request().url().endsWith('.js')?'/* synthetic resource marker */':'<!doctype html><html><head><script src="/bundle/app.4a1547283b.js"></script></head><body>合成测试页面，无真实游戏账号</body></html>'}));
+ await context.route('https://pokecatch-online.app/**',route=>route.fulfill({contentType:route.request().url().endsWith('.js')?'application/javascript':'text/html',body:route.request().url().endsWith('.js')?'/* synthetic resource marker */':'<!doctype html><html><head><script src="/bundle/app.221fb9ce33.js"></script></head><body>合成测试页面，无真实游戏账号</body></html>'}));
  await game.goto('https://pokecatch-online.app/');
  const save=JSON.parse(readFileSync('tests/fixtures/account-020.json','utf8'));
  Object.assign(save,{dex:{1:{shiny:false},6:{shiny:true},25:{shiny:false},150:{shiny:true}},wildN:123,money:24000,adv:{chapter:1,node:0,nodes:[{name:'合成测试地点'}],battle:{enemies:[{id:9,level:50}]}}});
@@ -22,7 +22,7 @@ try{
  await game.evaluate(save=>localStorage.setItem('gachamon-save-v1',JSON.stringify(save)),save);
  // Invoke the real extension content receiver via background, not a mock chrome object.
  const read=()=>worker.evaluate(async()=>{const [tab]=await chrome.tabs.query({url:'https://pokecatch-online.app/*'});return chrome.tabs.sendMessage(tab.id,{type:'POKECATCH_READ'});});
- const response=await read();assert.equal(response.ok,true);assert.equal(response.snapshot.asset,'app.4a1547283b.js');assert.equal(response.snapshot.save.trainer.id,'synthetic-eggs-020');
+ const response=await read();assert.equal(response.ok,true);assert.equal(response.snapshot.asset,'app.221fb9ce33.js');assert.equal(response.snapshot.save.trainer.id,'synthetic-eggs-020');
  const before=await game.evaluate(()=>localStorage.getItem('gachamon-save-v1'));
  const panel=await context.newPage();const errors=[];panel.on('pageerror',e=>errors.push(e.message));
  await panel.setViewportSize({width:380,height:1320});
@@ -54,10 +54,10 @@ try{
  await panel.getByRole('button',{name:'神兽收集',exact:true}).click();await panel.getByLabel('图鉴范围').selectOption('shiny');assert.equal(await panel.locator('.result-card').count(),1);
  await navigate('工具');await panel.getByText('24,000',{exact:true}).waitFor();
  await panel.setViewportSize({width:300,height:800});
- for(const [group,name]of [['总览',null],['预测','Mega 石预测'],['预测','孵蛋预测'],['预测','野外闪光预测'],['队伍','智能推图'],['队伍','智能配队'],['队伍','宝可梦培养'],['收集','图鉴收集'],['收集','神兽收集'],['工具','资源分析'],['工具','设置']]){
+ for(const [group,name]of [['总览',null],['预测','Mega 石预测'],['预测','孵蛋预测'],['预测','野外闪光预测'],['队伍','智能推图'],['队伍','智能配队'],['队伍','宝可梦培养'],['收集','图鉴收集'],['收集','神兽收集'],['工具','资源分析'],['工具','附加助手'],['工具','设置']]){
   await navigate(group,name);assert.equal(await panel.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'overflow '+name);
  }
- await navigate('总览');await panel.screenshot({path:shots+'/overview-narrow.png'});
+ await navigate('工具','附加助手');await panel.getByRole('button',{name:'开启自动任务'}).waitFor();await panel.screenshot({path:shots+'/addons-narrow.png'});await navigate('总览');await panel.screenshot({path:shots+'/overview-narrow.png'});
  assert.equal(await game.evaluate(()=>localStorage.getItem('gachamon-save-v1')),before);
  // Compressed save must produce identical real content-script projections.
  await game.evaluate(s=>localStorage.setItem('gachamon-save-v1',JSON.stringify(s)),packed);
@@ -76,5 +76,5 @@ try{
  await game.evaluate(()=>localStorage.removeItem('gachamon-save-v1'));
  assert.equal((await read()).ok,false);
  assert.deepEqual(errors,[]);
- console.log('PASS: 11-page navigation, collapsed details, collection/resources/type team/wild scenarios, real MV3 load, background/content messaging, synthetic save, worker prediction, filters, themes, 300px layout, unknown-version stop, missing save, no game mutation, no page errors, egg result precedence/pending, roster filters, compact save parity');
+ console.log('PASS: 12-page navigation, collapsed details, collection/resources/type team/wild scenarios, real MV3 load, background/content messaging, synthetic save, worker prediction, filters, themes, 300px layout, unknown-version stop, missing save, no game mutation, no page errors, egg result precedence/pending, roster filters, compact save parity');
 }finally{await context.close();assert.ok(resolve(profile).startsWith(resolve(tmpdir())+ (process.platform==='win32'?'\\':'/')));rmSync(profile,{recursive:true,force:true});}

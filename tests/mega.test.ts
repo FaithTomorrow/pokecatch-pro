@@ -4,13 +4,13 @@ import {hash} from '../src/core/hash';
 import {entries,predict} from '../src/predictors/mega';
 import cases from './fixtures/original-vectors.json';
 import hashes from './fixtures/hash-vectors.json';
-import current from './fixtures/current-vectors-040.json';
+import current from './fixtures/current-vectors-051.json';
 describe('存档边界',()=>{
  it.each([null,'','nope','{}','{"trainer":{"id":1}}','{"trainer":{"id":1,"since":2},"mega":{"r":{"x":-1}}}'])('rejects missing/corrupt input %s',raw=>expect(()=>parseSave(raw)).toThrow());
  it('支持直接、state、data 与双编码存档',()=>{for(const x of [cases[0].save,{state:cases[0].save},{data:cases[0].save},JSON.stringify(cases[0].save)])expect(parseSave(JSON.stringify(x)).trainer.id).toBe('synthetic-0');});
  it('只返回必要字段',()=>expect(parseSave(JSON.stringify({...cases[0].save,secret:'never',mons:[{}]}))).not.toHaveProperty('secret'));
  it('拒绝异常持有数据',()=>expect(()=>parseSave(JSON.stringify({...cases[0].save,mega:{g:{x:[-1,0]}}}))).toThrow());
- it('拒绝未知版本',()=>{expect(compatible('app.4a1547283b.js')).toBe(true);expect(compatible('app.04653a29e3.js')).toBe(false);expect(compatible('app.future.js')).toBe(false);expect(compatible(null)).toBe(false);});
+ it('拒绝未知版本',()=>{expect(compatible('app.221fb9ce33.js')).toBe(true);expect(compatible('app.04653a29e3.js')).toBe(false);expect(compatible('app.future.js')).toBe(false);expect(compatible(null)).toBe(false);});
 });
 describe('原 TXT 冻结对照',()=>{
  it.each(hashes)('Hash $input',({input,value})=>expect(hash(input)).toBe(value));

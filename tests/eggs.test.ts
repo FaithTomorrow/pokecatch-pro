@@ -4,7 +4,7 @@ import {projectBreeding,projectEgg} from '../src/adapters/breeding';
 import {projectRoster,compactMon} from '../src/adapters/roster';
 import {evaluateEgg,clientEggRate,berryScenarios} from '../src/predictors/eggs';
 import {speciesName,speciesTypes} from '../src/core/species';
-import oracle from './fixtures/egg-oracle-040.json';
+import oracle from './fixtures/egg-oracle-051.json';
 import account from './fixtures/account-020.json';
 import packed from './fixtures/account-020-compact.json';
 import decoded from './fixtures/account-020-decoded.json';

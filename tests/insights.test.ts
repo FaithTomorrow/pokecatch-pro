@@ -5,7 +5,7 @@ import {regionComplete,dexHas,meta} from '../src/core/collection';
 import {wildScenario} from '../src/predictors/wild';
 import {effectiveness,suggestTeam} from '../src/battle/matchups';
 import account from './fixtures/account-020.json';
-import oracle from './fixtures/wild-oracle-040.json';
+import oracle from './fixtures/wild-oracle-051.json';
 const full=()=>Object.fromEntries(Array.from({length:151},(_,i)=>[i+1,{shiny:false}]));
 describe('insights projection',()=>{
  it('plain and packed dex parity',()=>{const plain=projectInsights({dex:{25:{shiny:true}},items:{'belue-berry':2},money:123,wildN:2}),packed=projectInsights({fmt:2,mz:{dx:1},dex:{25:[1,2,3,1,0]},items:{'belue-berry':2},money:123,wildN:2});expect(packed).toEqual(plain);});

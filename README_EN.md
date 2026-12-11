@@ -1,6 +1,6 @@
-# PokéCatch Pro 0.4.0
+# PokéCatch Pro 0.5.0
 
-An unofficial, local-only, read-only Chrome MV3 side panel built with React, TypeScript and Vite.
+An unofficial, local-only Chrome MV3 side panel with opt-in automation built with React, TypeScript and Vite.
 Not affiliated with Pokémon, Nintendo, Game Freak or PokéCatch. No paid API or external backend required.
 
 ## Installation — no build required
@@ -25,11 +25,11 @@ No fake player data or simulated win rates are displayed.
 
 ## Compatibility and evidence
 
-Research date: 2026-12-10. Supported asset: `app.4a1547283b.js`, build `095768bf4e`.
+Research date: 2026-12-11. Supported asset: `app.221fb9ce33.js`, build `53e07250b5`.
 Unknown assets block predictions. The supplied TXT algorithm differs from the current game; separate profiles prevent old rates from being used in the UI.
 Original-script golden tests and current public wild/Spot function golden tests use synthetic saves. Real-player gameplay validation is still pending.
 Predictions assume all future attempts meet the stated prerequisites; the extension does not automatically validate your current map, party or unlock status.
-See [research](docs/RESEARCH.md), [privacy](PRIVACY.md), [licenses](THIRD_PARTY_NOTICES.md) and [screenshots](docs/screenshots/v0.4.0/eggs-dark.png). Screenshots are visibly labeled synthetic.
+See [research](docs/RESEARCH.md), [privacy](PRIVACY.md), [licenses](THIRD_PARTY_NOTICES.md) and [screenshots](docs/screenshots/v0.5.0/eggs-dark.png). Screenshots are visibly labeled synthetic.
 
 ## Development
 
@@ -43,7 +43,7 @@ npm run pack
 
 Use Node 24 (minimum 22.12). The official WASM Rollup build avoids native module loading restrictions on Windows.
 Build artifacts: `dist`, ZIP and SHA-256 checksum. The CI workflow builds artifacts without publishing a release.
-The extension reads only the game save key and projects only required fields. No mutation, automation, authentication access, telemetry, or uploads. Only theme preference persists.
+The extension reads only the game save key and projects only required fields. No direct save writes, authentication access, telemetry, or uploads. Opt-in automation clicks native game controls. Only theme preference persists.
 No explicit official permission for third-party prediction extensions was found in the public resources reviewed.
 Original code is MIT licensed; inspected game bundles and the user-supplied original script are not redistributed.
 
@@ -51,12 +51,16 @@ Original code is MIT licensed; inspected game bundles and the user-supplied orig
 
 Reload the existing unpacked extension in chrome://extensions, refresh the game and reopen the panel. If installed from a separate directory, replace its contents with the new ZIP first. No save migration required.
 
-273 automated tests pass, including 48 official client hatch-function vectors and compact-save parity. See [egg evidence and limitations](docs/EGGS_020.md). Online egg_open can override local Hash; no server access or account state is queried.
+298 automated tests pass, including 48 official client hatch-function vectors and compact-save parity. See [egg evidence and limitations](docs/EGGS_020.md). Online egg_open can override local Hash; no server access or account state is queried.
 
-## 0.4.0 redesign
+## 0.5.0 redesign
 
-Five navigation groups preserve all eleven modules. Compact result cards expand on demand; technical explanations are tucked into disclosures. See [current evidence](docs/RELEASE_040.md) and [validation](docs/VALIDATION.md).
+Five navigation groups preserve all twelve modules. Compact result cards expand on demand; technical explanations are tucked into disclosures. See [current evidence](docs/COMPATIBILITY_051.md) and [validation](docs/VALIDATION.md).
 
 ## GitHub downloads
 
 Source: https://github.com/FaithTomorrow/pokecatch-pro . Download the artifact from a successful Actions run (GitHub sign-in required), then extract the outer artifact and inner extension ZIP. No GitHub Release or Chrome Store listing has been published.
+
+## Opt-in automation (0.5.0)
+
+Tools → Add-ons enables a selected roaming target or Mega stone task. Native map/enter/restart buttons are clicked; the task stops when the saved target is owned. No ball-type or inventory controls are added. Native game behavior can continue after the extension stops. Tasks pause for account/tab/version changes and manual choices. No guarantee of success or account safety; synthetic-page tests only, no real-account gameplay acceptance. Hidden Spot claims and separate event/zone dungeons are unsupported.

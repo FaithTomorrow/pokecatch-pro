@@ -1,0 +1,144 @@
+{
+  "trainer": {
+    "id": "synthetic-eggs-020",
+    "since": 1700000000000
+  },
+  "mega": {
+    "r": {},
+    "n": {},
+    "q": {},
+    "g": {},
+    "s": {}
+  },
+  "team": [
+    "synthetic-team-1"
+  ],
+  "pension": {
+    "mons": [
+      {
+        "mon": {
+          "uid": "synthetic-ditto",
+          "id": 132,
+          "level": 20,
+          "shiny": true
+        }
+      },
+      {
+        "mon": {
+          "uid": "synthetic-parent",
+          "id": 1,
+          "level": 32,
+          "shiny": true
+        }
+      }
+    ],
+    "eggs": [
+      {
+        "uid": "synthetic-confirmed",
+        "id": 1,
+        "k": 4,
+        "so": 1,
+        "sp": 2,
+        "bx": 1,
+        "laidAt": 1796800000000,
+        "hatchAt": 1796814400000
+      },
+      {
+        "uid": "synthetic-pending",
+        "id": 25,
+        "k": 5,
+        "sp": 0,
+        "laidAt": 1796800001000,
+        "hatchAt": 1796814401000
+      },
+      {
+        "uid": "synthetic-explicit",
+        "id": 7,
+        "k": 6,
+        "shiny": false,
+        "laidAt": 1796800002000,
+        "hatchAt": 1796814402000
+      },
+      {
+        "uid": "synthetic-legacy",
+        "id": 4,
+        "sp": 1,
+        "bx": true,
+        "laidAt": 1700000000000,
+        "hatchAt": 1700014400000
+      }
+    ],
+    "laid": 20,
+    "bx": 2,
+    "egg": 3600000,
+    "eggGoal": 14400000,
+    "wait": [
+      {
+        "id": 442
+      }
+    ]
+  },
+  "under": {
+    "slots": [
+      {
+        "mons": [
+          {
+            "uid": "synthetic-under",
+            "id": 448,
+            "level": 50,
+            "rank": 1
+          }
+        ]
+      }
+    ]
+  },
+  "stats": {
+    "hatched": 16
+  },
+  "items": {
+    "belue-berry": 3
+  },
+  "tradeOut": {
+    "mon": {
+      "uid": "excluded-trade",
+      "id": 150,
+      "level": 99,
+      "shiny": true
+    }
+  },
+  "dex": {
+    "25": {
+      "regs": {
+        "kanto": 1
+      },
+      "caught": 1,
+      "shiny": true,
+      "n": 1
+    }
+  },
+  "wildN": 12,
+  "money": 300,
+  "mons": [
+    {
+      "shiny": true,
+      "uid": "synthetic-team-1",
+      "id": 6,
+      "level": 64,
+      "egg": true,
+      "rank": 2
+    },
+    {
+      "shiny": false,
+      "uid": "synthetic-pc-1",
+      "id": 25,
+      "level": 28
+    },
+    {
+      "shiny": false,
+      "uid": "synthetic-pc-2",
+      "id": 7,
+      "level": 12,
+      "egg": true
+    }
+  ]
+}

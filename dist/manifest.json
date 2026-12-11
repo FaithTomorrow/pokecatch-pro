@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "PokéCatch Pro",
-  "version": "0.4.0",
-  "description": "非官方、只读、本地运算的 Mega 石预测助手。",
+  "version": "0.5.0",
+  "description": "非官方游戏分析助手，附可选自动目标任务。",
   "minimum_chrome_version": "116",
   "permissions": [
     "sidePanel"

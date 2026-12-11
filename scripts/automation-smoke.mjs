@@ -1,0 +1,42 @@
+import {chromium} from '@playwright/test';
+import {readFileSync,mkdtempSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,resolve} from 'node:path';
+import assert from 'node:assert/strict';
+const profile=mkdtempSync(join(tmpdir(),'pokecatch-auto-test-')),ext=resolve('dist');
+const ctx=await chromium.launchPersistentContext(profile,{channel:'chromium',headless:true,args:['--disable-extensions-except='+ext,'--load-extension='+ext]});
+try{
+ const worker=ctx.serviceWorkers()[0]||await ctx.waitForEvent('serviceworker'),game=await ctx.newPage();
+ await ctx.route('https://pokecatch-online.app/**',route=>route.fulfill({contentType:route.request().url().endsWith('.js')?'application/javascript':'text/html',body:route.request().url().endsWith('.js')?'':'<html><head><script src="/bundle/app.221fb9ce33.js"></script></head><body>合成自动化控件测试</body></html>'}));
+ await game.goto('https://pokecatch-online.app/');
+ const save=JSON.parse(readFileSync('tests/fixtures/account-020.json','utf8'));
+ Object.assign(save,{adv:{chapter:1,unlocked:20,node:0,nodes:[{}]},roam:{caught:[],at:{243:{ch:0,until:Date.now()+600000}}}});
+ await game.evaluate(s=>{
+  localStorage.setItem('gachamon-save-v1',JSON.stringify(s));
+  document.body.innerHTML='<div id="screen-adventure" class="active"><button id="chapter-btn">地图</button></div><div id="screen-map"><button class="mp-row" data-ch="0">目标章</button><button class="mp-go" data-go="0">进入</button></div>';
+  window.testClicks=[];
+  const adv=document.querySelector('#screen-adventure'),map=document.querySelector('#screen-map');
+  const render=()=>{adv.style.display=adv.classList.contains('active')?'block':'none';map.style.display=map.classList.contains('active')?'block':'none';};render();
+  document.querySelector('#chapter-btn').onclick=()=>{window.testClicks.push('map');adv.classList.remove('active');map.classList.add('active');render();};
+  document.querySelector('.mp-go').onclick=()=>{window.testClicks.push('go');const r=JSON.parse(localStorage.getItem('gachamon-save-v1'));r.adv.chapter=0;localStorage.setItem('gachamon-save-v1',JSON.stringify(r));adv.classList.add('active');map.classList.remove('active');render();};
+ },save);
+ const send=(command,goal={kind:'roam',id:243,chapter:null})=>worker.evaluate(async({command,goal})=>{const [tab]=await chrome.tabs.query({url:'https://pokecatch-online.app/*'});return chrome.tabs.sendMessage(tab.id,{type:'POKECATCH_AUTOMATE',command,session:'synthetic-session',goal});},{command,goal});
+ await game.bringToFront();
+ assert.equal((await send('START')).status,'running');
+ await send('TICK');assert.deepEqual(await game.evaluate(()=>window.testClicks),['map']);
+ await new Promise(r=>setTimeout(r,3600));
+ await send('TICK');assert.deepEqual(await game.evaluate(()=>window.testClicks),['map','go']);
+ const before=await game.evaluate(()=>localStorage.getItem('gachamon-save-v1'));
+ await send('TICK');assert.equal(await game.evaluate(()=>localStorage.getItem('gachamon-save-v1')),before,'plugin must not write the save itself');
+ await game.evaluate(()=>{const r=JSON.parse(localStorage.getItem('gachamon-save-v1'));r.roam.caught=[243];localStorage.setItem('gachamon-save-v1',JSON.stringify(r));});
+ assert.equal((await send('TICK')).status,'completed');
+ await send('TICK');assert.deepEqual(await game.evaluate(()=>window.testClicks),['map','go']);
+ const stone={kind:'stone',key:'houndoominite',chapter:0,variant:'shiny'};
+ await send('START',stone);
+ await game.evaluate(()=>{const r=JSON.parse(localStorage.getItem('gachamon-save-v1'));r.mega.s.houndoominite=[1,0];localStorage.setItem('gachamon-save-v1',JSON.stringify(r));});
+ assert.equal((await send('TICK',stone)).status,'completed');
+ await send('START');await send('STOP');assert.equal((await send('TICK')).status,'paused');
+ await send('START');await game.evaluate(()=>{const r=JSON.parse(localStorage.getItem('gachamon-save-v1'));r.trainer.id='different-synthetic';localStorage.setItem('gachamon-save-v1',JSON.stringify(r));});assert.equal((await send('TICK')).status,'paused');
+ await game.evaluate(()=>{document.querySelector('script').src='/bundle/app.unknown.js';});assert.equal((await send('START')).status,'paused');
+ console.log('PASS: real MV3 content automation, synthetic native button navigation, capture/stone stop, explicit stop, account/version guards, no direct save writes');
+}finally{await ctx.close();}

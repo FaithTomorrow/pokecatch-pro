@@ -16,10 +16,11 @@ jobs:
       - run: node scripts/check-dist-sync.mjs
       - run: npx playwright install --with-deps chromium
       - run: node scripts/smoke.mjs
+      - run: node scripts/automation-smoke.mjs
       - run: npm run pack
       - uses: actions/upload-artifact@v4
         with:
-          name: pokecatch-pro-v0.4.0
+          name: pokecatch-pro-v0.5.0
           path: |
-            pokecatch-pro-v0.4.0.zip
-            pokecatch-pro-v0.4.0.zip.sha256
+            pokecatch-pro-v0.5.0.zip
+            pokecatch-pro-v0.5.0.zip.sha256

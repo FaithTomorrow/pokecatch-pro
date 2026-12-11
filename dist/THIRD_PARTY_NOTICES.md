@@ -94,3 +94,5 @@ SOFTWARE.
 The independently normalized species-meta, type-chart and locations JSON files contain factual species identifiers, form flags, numerical type relations and candidate place names/conditions from the same documented public game asset. No original implementation, descriptive prose, sprites, sound, or complete game bundle is redistributed. These factual tables and third-party names are not claimed as original MIT-licensed artwork. See docs/RELEASE_030.md for provenance. Interface SVG icons are original project geometry.
 
 Version 0.4.0 rechecks these factual tables against app.4a1547283b.js and lang-zh-Hans.7e87a6c308.js. Only candidate locations changed in the distributed factual tables. Original game source remains excluded.
+
+0.5.0 also includes 102 factual chapter labels/region identifiers, six underground theme/type sets and verified stone location associations from the same inspected public bundle. No narrative descriptions or game implementation code are redistributed.
