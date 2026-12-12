@@ -73,6 +73,9 @@ try{
  await navigate('预测','孵蛋预测');
  await panel.getByRole('heading',{name:'培育屋存档数据'}).waitFor();
  assert.equal(await panel.locator('.result-source').count(),0);
+ await navigate('队伍','智能配队');await panel.getByRole('heading',{name:'建议候选顺序'}).waitFor();assert.ok(await panel.locator('.result-card').count()>0);assert.equal(await panel.getByRole('checkbox',{name:'按上次规则估算'}).count(),0);
+ await panel.getByLabel('对手选择').selectOption('6');await panel.getByRole('heading',{name:'手动对比'}).waitFor();assert.ok(await panel.locator('.result-card').count()>0);
+ await navigate('队伍','智能推图');await panel.getByRole('heading',{name:'推图关注点'}).waitFor();assert.ok(await panel.locator('.result-card').count()>0);
  await navigate('队伍','宝可梦培养');assert.equal(await panel.locator('.row-title').count(),6);
  await navigate('工具','资源分析');await panel.getByText('24,000',{exact:true}).waitFor();
  await navigate('预测','Mega 石预测');assert.equal(await panel.locator('.mega-result').count(),0);

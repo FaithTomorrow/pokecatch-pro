@@ -1,4 +1,4 @@
-# PokéCatch Pro 0.5.1
+# PokéCatch Pro 0.5.2
 
 An unofficial, local-only Chrome MV3 side panel with opt-in automation built with React, TypeScript and Vite.
 Not affiliated with Pokémon, Nintendo, Game Freak or PokéCatch. No paid API or external backend required.
@@ -29,7 +29,7 @@ Research date: 2026-12-11. Last verified asset: `app.221fb9ce33.js`, build `53e0
 Unknown assets retain data views; predictions require explicit, visibly unverified previous-rule estimates. The supplied TXT algorithm differs from the last verified game; separate profiles prevent old rates from being used in the UI.
 Original-script golden tests and current public wild/Spot function golden tests use synthetic saves. Real-player gameplay validation is still pending.
 Predictions assume all future attempts meet the stated prerequisites; the extension does not automatically validate your current map, party or unlock status.
-See [research](docs/RESEARCH.md), [privacy](PRIVACY.md), [licenses](THIRD_PARTY_NOTICES.md) and [screenshots](docs/screenshots/v0.5.1/eggs-dark.png). Screenshots are visibly labeled synthetic.
+See [research](docs/RESEARCH.md), [privacy](PRIVACY.md), [licenses](THIRD_PARTY_NOTICES.md) and [screenshots](docs/screenshots/v0.5.2/eggs-dark.png). Screenshots are visibly labeled synthetic.
 
 ## Development
 
@@ -53,7 +53,7 @@ Reload the existing unpacked extension in chrome://extensions, refresh the game 
 
 303 automated tests pass, including 48 official client hatch-function vectors and compact-save parity. See [egg evidence and limitations](docs/EGGS_020.md). Online egg_open can override local Hash; no server access or account state is queried.
 
-## 0.5.1 redesign
+## 0.5.2 redesign
 
 Five navigation groups preserve all twelve modules. Compact result cards expand on demand; technical explanations are tucked into disclosures. See [current evidence](docs/COMPATIBILITY_051.md) and [validation](docs/VALIDATION.md).
 
@@ -61,7 +61,7 @@ Five navigation groups preserve all twelve modules. Compact result cards expand 
 
 Source: https://github.com/FaithTomorrow/pokecatch-pro . Download the artifact from a successful Actions run (GitHub sign-in required), then extract the outer artifact and inner extension ZIP. No GitHub Release or Chrome Store listing has been published.
 
-## Opt-in automation (0.5.1)
+## Opt-in automation (0.5.2)
 
 Tools → Add-ons enables a selected roaming target or Mega stone task. Native map/enter/restart buttons are clicked; the task stops when the saved target is owned. No ball-type or inventory controls are added. Native game behavior can continue after the extension stops. Tasks pause for account/tab/version changes and manual choices. No guarantee of success or account safety; synthetic-page tests only, no real-account gameplay acceptance. Hidden Spot claims and separate event/zone dungeons are unsupported.
 

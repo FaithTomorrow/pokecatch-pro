@@ -20,7 +20,7 @@ jobs:
       - run: npm run pack
       - uses: actions/upload-artifact@v4
         with:
-          name: pokecatch-pro-v0.5.1
+          name: pokecatch-pro-v0.5.2
           path: |
-            pokecatch-pro-v0.5.1.zip
-            pokecatch-pro-v0.5.1.zip.sha256
+            pokecatch-pro-v0.5.2.zip
+            pokecatch-pro-v0.5.2.zip.sha256

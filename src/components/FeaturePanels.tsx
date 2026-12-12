@@ -34,13 +34,14 @@ export function WildPanel({save}:{save:Save}){
  <Card><h2>怎么刷更合适</h2><p>优先选择已集齐地区图鉴的普通野外节点。目标宝可梦的候选地点可在图鉴中展开查看。</p><p>星桃果提升客户端闪光阈值，但不会锁定目标物种。切换地图不会重置野外计数。</p></Card>
  <Details title="计数与适用条件"><p>当前计数：{normal?.current??'未记录'}；无树果预计累计序号：{normal?.next??'—'}；树果方案累计序号：{berry?.next??'—'}。</p><p>按当前种子与 wildN，从下一个尚未消费的判定开始搜索。无 wildN 时按游戏规则回退 stats.battles。本页不声称自动识别你当前地图或实际树果有效期。</p><p>保持所选地区的收集加成及所选树果方案不变，才适用上述次数。游走神兽、活动、区域战斗等不消耗相同序列；群聚、伪装、特殊物种的最终捕获不由此页保证。中途回退遭遇、获得地区加成或改变效果后须刷新。</p><p>上限 200,000 次；无结果显示“—”，不是永远不会闪光。规则已核对公开实现并用合成输入对照，尚未完成真实账号实战验收。</p></Details></>;
 }
-export function BattlePanel({save,mode}:{save:Save;mode:'story'|'team'}){
+export function BattlePanel({save,mode,verified=true}:{save:Save;mode:'story'|'team';verified?:boolean}){
  const [target,setTarget]=useState('');
  const stored=save.insights?.status==='ready'?save.insights.enemies:[];
  const enemies=target?[{id:+target,level:stored[0]?.level??(save.roster?.mons.find(m=>m.location==='team')?.level||1)}]:stored;
  const recommendations=useMemo(()=>suggestTeam(save.roster?.status==='ready'?save.roster.mons:[],enemies),[save.roster,enemies.map(e=>`${e.id}:${e.level}`).join(',')]);
  const low=save.roster?.mons.filter(m=>m.location==='team'&&enemies.length&&m.level<Math.max(...enemies.map(e=>e.level))-5)||[];
  return <><div className="inline-note"><Icon name="team" size={16}/>属性与等级参考，不代表模拟胜率</div>
+ {!verified&&<p className="muted">根据实际持有成员与本地属性表推荐。游戏新版本的属性或组队限制若有变化，建议可能需要调整。</p>}
  <label className="field-label">{stored.length?'当前对手 / 手动对比':'选择对手'}<select aria-label="对手选择" value={target} onChange={e=>setTarget(e.target.value)}><option value="">{stored.length?'使用当前战斗阵容':'请选择宝可梦'}</option>{Object.keys(species).filter(id=>+id<=721).map(id=><option key={id} value={id}>{speciesName(+id)}</option>)}</select></label>
  {enemies.length?<Card><div className="section-head"><h2>{target?'手动对比':'当前对手'}</h2><span className="tag">{enemies.length} 只</span></div><div className="enemy-list">{enemies.map((e,i)=><div key={i}><b>{speciesName(e.id)}</b><span>{speciesTypes(e.id)}{` · Lv.${e.level}`}</span></div>)}</div>{target&&<small>手动对比等级取当前敌方或队伍首位；均缺失时用 Lv.1，仅作属性对比。</small>}</Card>:<Card className="empty"><Icon name="team" size={36}/><h2>先了解对手</h2><p>游戏进入战斗后刷新，或从上方选择一个对手。</p></Card>}
  {mode==='story'&&enemies.length>0&&<Card><h2>推图关注点</h2>{low.length?<p>等级偏低：{low.map(m=>speciesName(m.id)).join('、')}。先缩小与对手的等级差距。</p>:<p>优先检查属性覆盖与队伍状态，再决定是否继续练级。</p>}{save.roster?.mons.some(m=>m.location==='team'&&m.hp===0)&&<p>队伍有失去战斗能力的成员，请先恢复。</p>}<p>当前地点：{save.insights?.place||'未记录'}{save.insights?.chapter!==null&&save.insights?.chapter!==undefined?` · 第 ${save.insights.chapter+1} 章`:''}</p></Card>}
