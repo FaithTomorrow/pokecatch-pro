@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PokéCatch Pro",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "非官方游戏分析助手，附可选自动目标任务。",
   "minimum_chrome_version": "116",
   "permissions": [

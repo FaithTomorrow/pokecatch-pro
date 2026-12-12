@@ -3,7 +3,7 @@
 ## 数据流
 
 Chrome 工具栏 action → sidePanel → 当前活动标签页消息 → 隔离世界 content script → 指定 localStorage 键 → adapter → 最小 Snapshot → 本地 Worker → React 卡片。
-后台仅配置侧边栏行为，不保存存档。Worker 仅计算，不使用网络。未知版本在调用 Worker 前阻断。
+后台仅配置侧边栏行为，不保存存档。Worker 仅计算，不使用网络。未知版本按功能降级，只有显式开启旧规则估算才调用 Worker；自动任务仍按已核验指纹阻断。见 COMPATIBILITY_MODES.md。
 所有失败都会清空旧预测；标签页激活切换和来源标签页导航也清空旧数据，避免误认为其他账号的结果。
 
 ## 新版本适配

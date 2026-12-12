@@ -13,6 +13,7 @@ export function parseSave(raw:string|null):Save {
  let s:unknown;try{s=JSON.parse(raw);if(typeof s==='string')s=JSON.parse(s);}catch{throw new Error('存档 JSON 损坏。');}
  if(record(s))s=s.state||s.data||s;
  if(!record(s)||!record(s.trainer))throw new Error('不兼容：缺少 trainer。');
+ if(s.fmt!==undefined&&s.fmt!==2)throw new Error('未知存档格式，暂不读取；游戏版本号变化不会单独阻断。');
  const scalar=(x:unknown)=>typeof x==='string'&&x.length>0||typeof x==='number'&&Number.isFinite(x);
  if(!scalar(s.trainer.id)||!scalar(s.trainer.since))throw new Error('不兼容：trainer.id / since 缺失。');
  if(s.mega!==undefined&&!record(s.mega))throw new Error('不兼容：mega 结构异常。');

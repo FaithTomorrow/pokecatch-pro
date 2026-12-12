@@ -1,6 +1,6 @@
 # PokéCatch Pro
 
-非官方 Chrome MV3 游戏分析助手（附可选自动操作） · **0.5.0** · React / TypeScript / Vite
+非官方 Chrome MV3 游戏分析助手（附可选自动操作） · **0.5.1** · React / TypeScript / Vite
 
 本项目与 Pokémon、Nintendo、Game Freak 和 PokéCatch 官方无隶属关系，未获官方背书。
 所有账号计算在本机完成，不需要付费 API 或服务器。
@@ -15,18 +15,18 @@
 
 **以前下载的仓库 ZIP 没有 dist，请重新下载。** 根目录的 manifest.json 是构建配置，直接加载根目录会因缺少编译后的脚本而失败。不要双击 sidepanel.html，也不能把 ZIP 直接加载到 Chrome。
 
-另一种下载方式是 [Actions 构建产物](https://github.com/FaithTomorrow/pokecatch-pro/actions)（需要 GitHub 登录）：下载成功运行中的 pokecatch-pro-v0.5.0 artifact，解压外层 artifact，再解压里面的扩展 ZIP，加载内层含 manifest.json 的目录。
+另一种下载方式是 [Actions 构建产物](https://github.com/FaithTomorrow/pokecatch-pro/actions)（需要 GitHub 登录）：下载成功运行中的 pokecatch-pro-v0.5.1 artifact，解压外层 artifact，再解压里面的扩展 ZIP，加载内层含 manifest.json 的目录。
 
 无需粘贴存档或运行控制台脚本；默认分析模式不操作游戏；附加助手开启后会通过原生按钮改变游戏进度。当前没有 Chrome 商店或 GitHub Release 发行页。
 
 ## 从旧版本升级
 
-如果之前加载的是当前项目的 dist，在 chrome://extensions 找到 PokéCatch Pro，点击重新加载，然后刷新游戏官网并重新打开侧边栏。在「工具 → 设置 → 兼容性与功能状态」确认 v0.5.0。
-如果之前从独立解压目录安装，用 0.5.0 ZIP 的内容替换该目录后重新加载；不要同时启用两份扩展。无需修改或迁移游戏存档。
+如果之前加载的是当前项目的 dist，在 chrome://extensions 找到 PokéCatch Pro，点击重新加载，然后刷新游戏官网并重新打开侧边栏。在「工具 → 设置 → 兼容性与功能状态」确认 v0.5.1。
+如果之前从独立解压目录安装，用 0.5.1 ZIP 的内容替换该目录后重新加载；不要同时启用两份扩展。无需修改或迁移游戏存档。
 
 ## 功能与状态
 
-|模块|0.5.0 状态|
+|模块|0.5.1 状态|
 |---|---|
 |真实数据读取|已实现；白名单解析，只保留所需字段|
 |Mega 石|已实现；32 种 / 63 个渠道可掉落版本，普通与闪光、已有状态、地点与条件|
@@ -51,16 +51,16 @@
 
 |深色|浅色|
 |---|---|
-|![深色合成测试截图](docs/screenshots/v0.5.0/overview-dark.png)|![浅色合成测试截图](docs/screenshots/v0.5.0/overview-light.png)|
+|![深色合成测试截图](docs/screenshots/v0.5.1/overview-dark.png)|![浅色合成测试截图](docs/screenshots/v0.5.1/overview-light.png)|
 
-[持有列表截图](docs/screenshots/v0.5.0/roster-dark.png) · [Mega 截图](docs/screenshots/v0.5.0/mega-dark.png)
+[持有列表截图](docs/screenshots/v0.5.1/roster-dark.png) · [Mega 截图](docs/screenshots/v0.5.1/mega-dark.png)
 
 使用原创几何图标，不分发未获授权的宝可梦美术。
 
 ## 兼容与算法
 
-调研时间 2026-12-11；适配资源 `app.221fb9ce33.js` / 构建 `53e07250b5`。
-未知版本停止预测，不能通过关闭警告强行计算。
+算法最后核验时间 2026-12-11；已验证资源 `app.221fb9ce33.js` / 构建 `53e07250b5`。
+游戏更新不再禁用整个面板：结构正常即可读取存档。未知版默认暂停预测，可手动开启明确标注的旧规则估算；自动操作仍暂停。详见 [分层兼容](docs/COMPATIBILITY_MODES.md)。
 当前游戏与用户 TXT 有明显差异：章节基础掉率 5%→3%，部分野外 5%→3%，黑鲁加 2.5%→1.5%，艾路雷朵 Spot 队伍要求修正。
 TXT profile 仅用于原脚本回归，实际 UI 使用 current profile。
 已静态核对公开代码，且完成原脚本/当前函数合成对照；尚未以真实玩家账号完成掉落实战验收。
@@ -110,13 +110,13 @@ Rollup 使用官方 WASM 实现，以兼容限制原生 Node 插件加载的 Win
 官网公开资料未发现明确批准第三方预测插件的规则，不应将本项目视为官方授权。
 原创代码 MIT；原 TXT 未附明确许可证，因此不纳入 Git 或安装包。第三方依赖及参考仓库审计见 [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md)。
 
-## 0.5.0 导航与验证
+## 0.5.1 导航与验证
 
 五个固定入口：总览、预测、队伍、收集、工具。12 个模块在组内切换。默认只呈现结果，点击条目展开条件和计数；研究与隐私说明集中在设置。支持 300 像素宽度。
 
-见 [0.5.0 算法与边界](docs/COMPATIBILITY_051.md) 和 [验证记录](docs/VALIDATION.md)。
+见 [0.5.1 算法与边界](docs/COMPATIBILITY_051.md) 和 [验证记录](docs/VALIDATION.md)。
 
-## 附加助手（0.5.0，默认关闭）
+## 附加助手（0.5.1，默认关闭）
 
 工具 → 附加助手 → 选择游走神兽或 Mega 进化石 → 选择地图 → 开启自动任务。目标已捕获/已获得即停止插件操作。神兽可选择跟随存档位置；普通地图中的 Mega 章节团战由游戏原生逻辑触发，不保证天气、掉率或胜利。
 
