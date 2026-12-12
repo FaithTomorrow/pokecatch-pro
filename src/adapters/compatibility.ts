@@ -1,5 +1,5 @@
 import {compatible} from './save';
-export function capabilities(asset:string|null,allowEstimates=false){
+export function capabilities(asset:string|null){
  const verified=compatible(asset);
- return {verified,predict:verified||allowEstimates,automate:verified,mode:verified?'verified':allowEstimates?'estimate':'data'} as const;
+ return {verified,predict:true,automate:verified,mode:verified?'verified':'builtin'} as const;
 }

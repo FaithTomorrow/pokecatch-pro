@@ -7,8 +7,8 @@ import locations from '../src/data/locations.json';
 import {capabilities} from '../src/adapters/compatibility';
 
 describe('版本变化按功能降级',()=>{
- it.each(['app.future.js',null])('unknown %s keeps data without verified predictions',asset=>{expect(capabilities(asset)).toEqual({verified:false,predict:false,automate:false,mode:'data'});expect(parseSave(JSON.stringify(plain)).roster?.status).toBe('ready');});
- it('explicit estimates never authorize automation',()=>expect(capabilities('app.future.js',true)).toEqual({verified:false,predict:true,automate:false,mode:'estimate'}));
+ it.each(['app.future.js',null])('unknown %s keeps built-in predictions available',asset=>{expect(capabilities(asset)).toEqual({verified:false,predict:true,automate:false,mode:'builtin'});expect(parseSave(JSON.stringify(plain)).roster?.status).toBe('ready');});
+ it('old game assets also retain predictions without enabling automation',()=>expect(capabilities('app.4a1547283b.js')).toEqual({verified:false,predict:true,automate:false,mode:'builtin'}));
  it('verified rules need no estimate switch',()=>expect(capabilities(ASSET)).toEqual({verified:true,predict:true,automate:true,mode:'verified'}));
  it('a changed save schema still fails closed',()=>expect(()=>parseSave(JSON.stringify({...plain,fmt:3}))).toThrow('未知存档格式'));
 });
